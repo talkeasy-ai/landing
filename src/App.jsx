@@ -5,6 +5,7 @@ import Solution from './pages/Solution'
 import Contact from './pages/Contact'
 import Blog from './pages/Blog'
 import BlogPost from './pages/BlogPost'
+import Privacy from './pages/Privacy'
 // import Roadmap from './pages/Roadmap'
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/:slug" element={<BlogPost />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/privacy" element={<Privacy />} />
       </Routes>
     </Router>
   )
